@@ -1,0 +1,69 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    min-height: 100dvh;
+    background: #faf6f1;
+    color: #3f3640;
+    font-family: 'Jost', 'Century Gothic', sans-serif;
+    font-weight: 300;
+}
+
+#lock {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    width: min(85vw, 320px);
+    text-align: center;
+}
+
+label {
+    color: #6f636a;
+    font-size: 0.75rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+}
+
+input {
+    width: 100%;
+    padding: 0.6rem;
+    text-align: center;
+    font: inherit;
+    font-size: 18px; /* 16px or more stops iPhones zooming in */
+    color: inherit;
+    background: transparent;
+    border: 0;
+    border-bottom: 1px solid #a8895f;
+    border-radius: 0;
+    outline: none;
+}
+
+button {
+    padding: 0.7rem 2.25rem;
+    font: inherit;
+    font-size: 0.75rem;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: inherit;
+    background: transparent;
+    border: 1px solid #a8895f;
+    border-radius: 999px;
+    cursor: pointer;
+}
+button:disabled {
+    opacity: 0.5;
+}
+
+#message {
+    min-height: 1.5em;
+    color: #9d5c6f;
+    font-size: 0.85rem;
+}
