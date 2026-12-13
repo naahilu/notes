@@ -67,3 +67,12 @@ button:disabled {
     color: #9d5c6f;
     font-size: 0.85rem;
 }
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0 0 auto;
+    height: env(safe-area-inset-top);
+    background: linear-gradient(#a8707f 65%, rgba(168, 112, 127, 0));
+    pointer-events: none;
+}
